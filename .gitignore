@@ -1,0 +1,12 @@
+build/
+build-*/
+out/
+cmake-build-*/
+.vs/
+.vscode/
+*.exe
+*.obj
+*.o
+*.ilk
+*.pdb
+docs/screenshots/*.bmp
